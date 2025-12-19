@@ -2,6 +2,8 @@
 
 An IoT monitoring project using an **ESP32** and **DHT11 sensor** to measure temperature and humidity, store data in **Firebase Realtime Database**, and display it on an **always-online web dashboard** hosted on **GitHub Pages**.
 
+The link :- https://zardaptor.github.io/esp32-dashboard/
+
 ## 📸 Project Overview
 
 ### Hardware Setup
@@ -29,8 +31,6 @@ Web Dashboard (GitHub Pages)
 - Website only **reads data**
 - Website works even if ESP32 is offline
 
----
-
 ## 🔧 Hardware Used
 
 - ESP32 development board
@@ -46,8 +46,6 @@ Web Dashboard (GitHub Pages)
 | DATA     | GPIO 4   |
 | GND      | GND      |
 
----
-
 ## 📡 Software & Services
 
 - Arduino IDE
@@ -55,8 +53,6 @@ Web Dashboard (GitHub Pages)
 - GitHub Pages
 - Chart.js (graph)
 - NTP (time synchronization)
-
----
 
 ## ⚙️ ESP32 Firmware Features
 
@@ -68,8 +64,6 @@ Web Dashboard (GitHub Pages)
   - humidity
   - lastSeen (Unix timestamp)
 
----
-
 ## 🌐 Web Dashboard Features
 
 - Always online (GitHub Pages)
@@ -79,8 +73,6 @@ Web Dashboard (GitHub Pages)
 - Dark mode
 - Firebase-backed (no direct ESP32 connection)
 
----
-
 ## 🔌 ONLINE / OFFLINE Logic
 
 - ESP32 sends `lastSeen` as Unix time
@@ -89,21 +81,3 @@ Web Dashboard (GitHub Pages)
 - Otherwise → **OFFLINE**
 
 Works reliably across reboots and power loss.
-
----
-
-## 🚀 Setup Summary
-
-### 1️⃣ Firebase
-- Create Firebase project
-- Enable Realtime Database
-- Set rules:
-```json
-{
-  "rules": {
-    "sensor": {
-      ".read": true,
-      ".write": true
-    }
-  }
-}
