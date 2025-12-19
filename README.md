@@ -5,10 +5,10 @@ An IoT monitoring project using an **ESP32** and **DHT11 sensor** to measure tem
 ## 📸 Project Overview
 
 ### Hardware Setup
-![ESP32 + DHT11](images/hardware.jpg)
+![ESP32 + DHT11](hardware.jpg)
 
 ### Web Dashboard
-![Web Dashboard](images/dashboard.png)
+![Web Dashboard](dashboard.jpg)
 
 ---
 
