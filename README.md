@@ -12,25 +12,6 @@ The link :- https://zardaptor.github.io/esp32-dashboard/
 ### Web Dashboard
 ![Web Dashboard](dashboard.jpg)
 
----
-
-## 🧱 System Architecture
-
-ESP32 + DHT11
-│
-│ HTTPS (JSON)
-▼
-Firebase Realtime Database
-▲
-│ HTTPS (fetch)
-▼
-Web Dashboard (GitHub Pages)
-
-
-- ESP32 only **pushes data**
-- Website only **reads data**
-- Website works even if ESP32 is offline
-
 ## 🔧 Hardware Used
 
 - ESP32 development board
